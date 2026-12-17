@@ -1,0 +1,10 @@
+.idea/
+.venv*/
+__pycache__/
+data/raw/
+data/weights/
+.DS_Store
+*.py[cod]
+.planning/
+/results/
+/output/
